@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zunaira Khan | Portfolio</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800 dark:bg-gray-900 dark:text-white transition-all duration-300">
+
+  <!-- Introduction -->
+  <section id="intro" class="text-center py-10 px-6">
+    <img src="assets/profile.png" alt="Profile Picture" class="w-32 h-32 rounded-full mx-auto shadow-md object-cover" />
+    <h1 class="text-4xl font-bold mt-6">Zunaira Khan</h1>
+    <h2 class="text-xl text-blue-600 mb-3">Front-End Developer</h2>
+    <p class="max-w-2xl mx-auto text-gray-600 dark:text-gray-300 leading-relaxed">
+Hi! I'm a passionate front-end developer who loves bringing designs to life through clean code 
+and modern web technologies. With a growing portfolio and hands-on experience in responsive design,
+ I enjoy solving problems and building beautiful, functional user experiences.    </p>
+  </section>
+
+  <!-- Skills -->
+<section id="skills" class="py-20 px-6 bg-gradient-to-b from-white to-gray-100 dark:from-gray-900 dark:to-gray-800" data-aos="fade-up">
+  <h3 class="text-4xl font-bold text-center text-gray-800 dark:text-white mb-12">My Skills</h3>
+  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 max-w-5xl mx-auto">
+    
+    <!-- Skill Card -->
+    <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all text-center">
+      <i class="fab fa-html5 text-orange-600 text-5xl mb-4"></i>
+      <h4 class="text-lg font-semibold">HTML</h4>
+    </div>
+
+    <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all text-center">
+      <i class="fab fa-css3-alt text-blue-600 text-5xl mb-4"></i>
+      <h4 class="text-lg font-semibold">CSS</h4>
+    </div>
+
+    <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all text-center">
+      <i class="fab fa-js-square text-yellow-400 text-5xl mb-4"></i>
+      <h4 class="text-lg font-semibold">JavaScript</h4>
+    </div>
+
+    <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all text-center">
+      <i class="fab fa-react text-blue-400 text-5xl mb-4"></i>
+      <h4 class="text-lg font-semibold">React (Basic)</h4>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Projects -->
+  <section id="projects" class="py-16 px-6 container mx-auto" data-aos="fade-up">
+    <h3 class="text-3xl font-bold text-center mb-10">Projects</h3>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Weather App -->
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-lg shadow hover:shadow-lg transition-all duration-300">
+        <img src="assets/Weather Picture.jpeg" alt="Weather App" class="w-full h-40 object-cover rounded" />
+        <h4 class="text-xl font-semibold mt-4">Weather App</h4>
+        <p class="text-sm my-2">Responsive weather app that fetches real-time weather using API.</p>
+        <div class="flex gap-4 text-sm mt-2">
+          <a href="#" class="text-blue-500 hover:underline">GitHub</a>
+          <a href="#" class="text-blue-500 hover:underline">Live Demo</a>
+        </div>
+      </div>
+
+      <!-- To-Do List -->
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-lg shadow hover:shadow-lg transition-all duration-300">
+        <img src="assets/List Picture.jpg" alt="To-Do List" class="w-full h-40 object-cover rounded" />
+        <h4 class="text-xl font-semibold mt-4">To-Do List</h4>
+        <p class="text-sm my-2">A minimalist to-do tracker that uses local storage.</p>
+        <div class="flex gap-4 text-sm mt-2">
+          <a href="#" class="text-blue-500 hover:underline">GitHub</a>
+          <a href="#" class="text-blue-500 hover:underline">Live Demo</a>
+        </div>
+      </div>
+
+      <!-- Landing Page -->
+      <div class="bg-white dark:bg-gray-800 p-5 rounded-lg shadow hover:shadow-lg transition-all duration-300">
+        <img src="assets/Landing page.jpeg" alt="Landing Page" class="w-full h-40 object-cover rounded" />
+        <h4 class="text-xl font-semibold mt-4">Landing Page</h4>
+        <p class="text-sm my-2">Professional landing page designed using Tailwind CSS.</p>
+        <div class="flex gap-4 text-sm mt-2">
+          <a href="#" class="text-blue-500 hover:underline">GitHub</a>
+          <a href="#" class="text-blue-500 hover:underline">Live Demo</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="text-center py-16 px-6" data-aos="fade-up">
+    <h3 class="text-3xl font-bold mb-6">Contact Me</h3>
+    <p>Email: <a href="mailto:zunaira.khan016@gmail.com" class="text-blue-500 hover:underline">zunaira.khan016@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/yourgithub" class="text-blue-500 hover:underline">zunaira.khan</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" class="text-blue-500 hover:underline">zunaira.khan1615</a></p>
+
+    <!-- Contact Form -->
+    <form class="mt-8 max-w-xl mx-auto grid grid-cols-1 gap-4">
+      <input type="text" placeholder="Your Name" class="p-3 rounded border dark:bg-gray-700" />
+      <input type="email" placeholder="Your Email" class="p-3 rounded border dark:bg-gray-700" />
+      <textarea placeholder="Your Message" rows="4" class="p-3 rounded border dark:bg-gray-700"></textarea>
+      <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded transition-all">Send</button>
+    </form>
+  </section>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+
+</body>
+</html>
